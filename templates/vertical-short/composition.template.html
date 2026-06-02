@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: #111;
+      font-family: PingFang SC, Helvetica Neue, Arial, sans-serif;
+      color: white;
+    }
+    .root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(0, 150, 136, 0.35), transparent 36%),
+        linear-gradient(155deg, #141414 0%, #25312f 44%, #f2f0e8 100%);
+    }
+    .scene {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      animation-name: showScene;
+      animation-fill-mode: both;
+      animation-timing-function: ease;
+    }
+    .media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(1.06) contrast(1.04);
+    }
+    .media.placeholder {
+      display: grid;
+      place-items: center;
+      padding: 96px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0)),
+        #1d2826;
+      color: rgba(255,255,255,0.76);
+      font-size: 38px;
+      text-align: center;
+    }
+    .shade {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0.06) 34%, rgba(0,0,0,0.72) 100%);
+    }
+    .caption {
+      position: absolute;
+      left: 72px;
+      right: 72px;
+      bottom: 220px;
+      max-width: 900px;
+      font-size: 58px;
+      line-height: 1.16;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-wrap: balance;
+      text-shadow: 0 8px 28px rgba(0,0,0,0.55);
+    }
+    .kicker {
+      position: absolute;
+      left: 72px;
+      top: 180px;
+      font-size: 30px;
+      letter-spacing: 0;
+      color: rgba(255,255,255,0.78);
+    }
+    .progress {
+      position: absolute;
+      left: 72px;
+      right: 72px;
+      bottom: 92px;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.18);
+      overflow: hidden;
+    }
+    .progress span {
+      display: block;
+      width: 100%;
+      height: 100%;
+      transform-origin: left center;
+      background: #f4d35e;
+      animation: progress {{DURATION}}s linear both;
+    }
+    @keyframes showScene {
+      0% { opacity: 0; transform: scale(1.015); }
+      8% { opacity: 1; transform: scale(1); }
+      92% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(1.01); }
+    }
+    @keyframes progress {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+  </style>
+</head>
+<body>
+  <main class="root" data-width="1080" data-height="1920" data-duration="{{DURATION}}">
+{{SCENES}}
+{{AUDIO}}
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </main>
+</body>
+</html>

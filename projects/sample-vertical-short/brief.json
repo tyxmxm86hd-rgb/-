@@ -1,0 +1,58 @@
+{
+  "project_slug": "sample-vertical-short",
+  "title": "30秒竖屏短视频自动剪辑样例",
+  "platform": "douyin/xiaohongshu/reels",
+  "aspect_ratio": "9:16",
+  "duration_sec": 30,
+  "audience": "需要快速理解自动化剪辑工作流的内容创作者",
+  "goal": "展示只填 brief、放素材，就能让 Codex 生成短视频工程",
+  "core_message": "把脚本、分镜、字幕和导出流程标准化，短视频制作会更稳定",
+  "tone": "清晰、利落、有执行感",
+  "hook": "别再从空白时间线开始剪视频了。",
+  "structure": [
+    "hook",
+    "pain_point",
+    "workflow",
+    "result",
+    "call_to_action"
+  ],
+  "must_include": [
+    "brief",
+    "素材",
+    "脚本",
+    "分镜",
+    "字幕",
+    "导出"
+  ],
+  "avoid": [
+    "过度花哨",
+    "复杂术语堆叠"
+  ],
+  "assets": [
+    {
+      "file": "demo-footage.mp4",
+      "role": "main_footage",
+      "notes": "样例占位；实际使用时放入 inbox/assets"
+    }
+  ],
+  "music": {
+    "style": "modern light beat, clean tech",
+    "source": "royalty_free_or_user_supplied",
+    "file": ""
+  },
+  "voiceover": {
+    "needed": false,
+    "voice": "natural mandarin",
+    "notes": "默认用字幕驱动；需要配音时再填"
+  },
+  "captions": {
+    "language": "zh-CN",
+    "style": "large_safe_area"
+  },
+  "export": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "format": "mp4",
+    "quality": "social"
+  }
+}

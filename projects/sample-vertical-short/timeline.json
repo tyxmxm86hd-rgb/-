@@ -1,0 +1,56 @@
+{
+  "duration_sec": 30,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "s01",
+      "start": 0,
+      "duration": 6,
+      "title": "Hook",
+      "caption": "别再从空白时间线开始剪视频了。",
+      "visual_asset": "",
+      "notes": "围绕 hook 设计画面；由 Codex 根据 brief 和素材细化。"
+    },
+    {
+      "id": "s02",
+      "start": 6,
+      "duration": 6,
+      "title": "Pain Point",
+      "caption": "pain point",
+      "visual_asset": "",
+      "notes": "围绕 pain_point 设计画面；由 Codex 根据 brief 和素材细化。"
+    },
+    {
+      "id": "s03",
+      "start": 12,
+      "duration": 6,
+      "title": "Workflow",
+      "caption": "workflow",
+      "visual_asset": "",
+      "notes": "围绕 workflow 设计画面；由 Codex 根据 brief 和素材细化。"
+    },
+    {
+      "id": "s04",
+      "start": 18,
+      "duration": 6,
+      "title": "Result",
+      "caption": "result",
+      "visual_asset": "",
+      "notes": "围绕 result 设计画面；由 Codex 根据 brief 和素材细化。"
+    },
+    {
+      "id": "s05",
+      "start": 24,
+      "duration": 6,
+      "title": "Call To Action",
+      "caption": "call to action",
+      "visual_asset": "",
+      "notes": "围绕 call_to_action 设计画面；由 Codex 根据 brief 和素材细化。"
+    }
+  ],
+  "music": {
+    "style": "modern light beat, clean tech",
+    "source": "royalty_free_or_user_supplied",
+    "file": ""
+  }
+}

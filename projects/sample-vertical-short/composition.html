@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>30秒竖屏短视频自动剪辑样例</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: #111;
+      font-family: PingFang SC, Helvetica Neue, Arial, sans-serif;
+      color: white;
+    }
+    .root {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 30% 20%, rgba(0, 150, 136, 0.35), transparent 36%),
+        linear-gradient(155deg, #141414 0%, #25312f 44%, #f2f0e8 100%);
+    }
+    .scene {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      animation-name: showScene;
+      animation-fill-mode: both;
+      animation-timing-function: ease;
+    }
+    .media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(1.06) contrast(1.04);
+    }
+    .media.placeholder {
+      display: grid;
+      place-items: center;
+      padding: 96px;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0)),
+        #1d2826;
+      color: rgba(255,255,255,0.76);
+      font-size: 38px;
+      text-align: center;
+    }
+    .shade {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0.06) 34%, rgba(0,0,0,0.72) 100%);
+    }
+    .caption {
+      position: absolute;
+      left: 72px;
+      right: 72px;
+      bottom: 220px;
+      max-width: 900px;
+      font-size: 58px;
+      line-height: 1.16;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-wrap: balance;
+      text-shadow: 0 8px 28px rgba(0,0,0,0.55);
+    }
+    .kicker {
+      position: absolute;
+      left: 72px;
+      top: 180px;
+      font-size: 30px;
+      letter-spacing: 0;
+      color: rgba(255,255,255,0.78);
+    }
+    .progress {
+      position: absolute;
+      left: 72px;
+      right: 72px;
+      bottom: 92px;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.18);
+      overflow: hidden;
+    }
+    .progress span {
+      display: block;
+      width: 100%;
+      height: 100%;
+      transform-origin: left center;
+      background: #f4d35e;
+      animation: progress 30s linear both;
+    }
+    @keyframes showScene {
+      0% { opacity: 0; transform: scale(1.015); }
+      8% { opacity: 1; transform: scale(1); }
+      92% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(1.01); }
+    }
+    @keyframes progress {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+  </style>
+</head>
+<body>
+  <main class="root" data-width="1080" data-height="1920" data-duration="30">
+    <section class="scene" data-start="0" data-duration="6" style="animation-delay:0.0s; animation-duration:6.0s;">
+      <div class="media placeholder">围绕 hook 设计画面；由 Codex 根据 brief 和素材细化。</div>
+      <div class="shade"></div>
+      <div class="kicker">Hook</div>
+      <div class="caption">别再从空白时间线开始剪视频了。</div>
+    </section>
+    <section class="scene" data-start="6" data-duration="6" style="animation-delay:6.0s; animation-duration:6.0s;">
+      <div class="media placeholder">围绕 pain_point 设计画面；由 Codex 根据 brief 和素材细化。</div>
+      <div class="shade"></div>
+      <div class="kicker">Pain Point</div>
+      <div class="caption">pain point</div>
+    </section>
+    <section class="scene" data-start="12" data-duration="6" style="animation-delay:12.0s; animation-duration:6.0s;">
+      <div class="media placeholder">围绕 workflow 设计画面；由 Codex 根据 brief 和素材细化。</div>
+      <div class="shade"></div>
+      <div class="kicker">Workflow</div>
+      <div class="caption">workflow</div>
+    </section>
+    <section class="scene" data-start="18" data-duration="6" style="animation-delay:18.0s; animation-duration:6.0s;">
+      <div class="media placeholder">围绕 result 设计画面；由 Codex 根据 brief 和素材细化。</div>
+      <div class="shade"></div>
+      <div class="kicker">Result</div>
+      <div class="caption">result</div>
+    </section>
+    <section class="scene" data-start="24" data-duration="6" style="animation-delay:24.0s; animation-duration:6.0s;">
+      <div class="media placeholder">围绕 call_to_action 设计画面；由 Codex 根据 brief 和素材细化。</div>
+      <div class="shade"></div>
+      <div class="kicker">Call To Action</div>
+      <div class="caption">call to action</div>
+    </section>
+
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </main>
+</body>
+</html>

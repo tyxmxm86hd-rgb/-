@@ -1,0 +1,58 @@
+{
+  "project_slug": "my-first-short",
+  "title": "填写这条短视频标题",
+  "platform": "douyin/xiaohongshu/reels",
+  "aspect_ratio": "9:16",
+  "duration_sec": 30,
+  "audience": "目标观众是谁",
+  "goal": "这条视频要达成什么结果",
+  "core_message": "一句话核心信息",
+  "tone": "专业、轻快、有记忆点",
+  "hook": "开头 3 秒要抓住人的话",
+  "structure": [
+    "hook",
+    "problem",
+    "solution",
+    "proof",
+    "call_to_action"
+  ],
+  "must_include": [
+    "必须出现的信息 1",
+    "必须出现的信息 2"
+  ],
+  "avoid": [
+    "不要出现的信息或风格"
+  ],
+  "assets": [
+    {
+      "file": "your-main-footage.mp4",
+      "role": "main_footage",
+      "notes": "把文件放入 inbox/assets 后，在这里填写文件名"
+    },
+    {
+      "file": "product-photo.jpg",
+      "role": "image",
+      "notes": "可选"
+    }
+  ],
+  "music": {
+    "style": "clean upbeat",
+    "source": "royalty_free_or_user_supplied",
+    "file": ""
+  },
+  "voiceover": {
+    "needed": false,
+    "voice": "natural mandarin",
+    "notes": ""
+  },
+  "captions": {
+    "language": "zh-CN",
+    "style": "large_safe_area"
+  },
+  "export": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "format": "mp4",
+    "quality": "social"
+  }
+}

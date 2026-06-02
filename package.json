@@ -1,0 +1,17 @@
+{
+  "name": "codex-hyperframes-ffmpeg-short-video-workflow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codex + HyperFrames + FFmpeg short video automation workspace",
+  "scripts": {
+    "check": "bash scripts/00_check_environment.sh",
+    "create": "python3 scripts/01_create_project.py",
+    "compile": "python3 scripts/02_compile_composition.py",
+    "render": "bash scripts/03_render_hyperframes.sh",
+    "export": "bash scripts/04_export_ffmpeg.sh",
+    "workflow": "bash scripts/run_workflow.sh"
+  },
+  "devDependencies": {
+    "hyperframes": "^0.6.69"
+  }
+}
